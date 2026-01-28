@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Indie Flower", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 105vh;
+    background: url(../img/ss.jpeg) no-repeat ;
+    background-size: cover;
+    background-position: center;
+}
+
+.form1{
+    padding: 6px;
+}
+
+nav{
+    background-color: #81fa55;
+}
+
+
+
+.navbar-brand{
+    padding: 6px;
+
+}
+
+.clase1{
+    width: 400px;
+    background: transparent;
+    border: 4px solid rgb(255, 255, 255, .2);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 10px rgb(255, 255, 255, .2);
+    color: #fff;
+    border-radius: 10px;
+    padding: 30px 40px;
+}
+
+.clase1 h3{
+    font-size: 25px;
+    text-align: center;
+}
+
+.clase1 .input_box{
+    position: relative;
+    width: 100%;
+    height: 40px;
+    margin: 30px 0;
+}
+
+.input_box input{
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    border: 2px solid #bb55fa;
+    border-radius: 40px;
+    font-size: 16px;
+    color: #fff;
+    padding: 20px 45px 20px 20px;
+    
+}
+
+.input_box input::placeholder {
+    color: #fff;
+}
+
+.input_box i{
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+}
+
+form .btn{
+    border: 2px solid #5591fa;
+    color: #fff;
+}
+
+form .btn:hover{
+    background-color: #5591fa;
+    color: #070505;
+    border: none;
+}
+
+.button{
+    width: 100%;
+    height: 40px;
+    background: #fff;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgb(0, 0, 0, .1); 
+    cursor: pointer;
+    font-size: 16px;   
+    color: #333;
+    font-weight: 600;
+}
+
+.button:hover{
+    background: #bb55fa;
+    color: #fff;
+
+}
+.clase1 .register_link{
+    font-size: 14.5px;
+    text-align: center;
+    margin: 15px 0 15px;
+}
+
+.register_link p a{
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.register_link p a:hover{
+    text-decoration: underline;
+    color: #bb55fa;
+}
+

@@ -1,0 +1,344 @@
+@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Indie Flower", cursive;
+    font-weight: 400;
+    font-style: normal;
+    
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    align-items: center;
+    min-height: 105vh;
+    background: url(../img/ss.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    margin-left: 80px;
+    margin-top: 50px;
+  
+    transition: margin-left 300ms cubic-bezier(0.0785, 0.82, 0.165, 1);
+}
+
+.container_main{
+    color: #0c0d01;
+    /*margin-left: 50px;*/
+    padding: 20px;
+    box-sizing: border-box;
+    backdrop-filter: blur(10px);
+    /*text-align:center;*/
+}
+
+.columnas{
+    column-count: 3;
+    column-gap:20px;
+    list-style: none;
+    column-rule:4px solid black;
+    text-align: center;
+}
+.card-img-top{
+    width: 200px
+}
+.card{
+    color: #070505;
+    font-size: 150%;
+    
+}
+.card-title{
+    color: black;
+    font-weight: bold;
+    font-size: 100%;
+}
+hr{
+    border-color: transparent;
+}
+
+form .btn{
+    border: 2px solid #5591fa;
+    color: #fff;
+}
+
+form .btn:hover{
+    background-color: #5591fa;
+    color: #070505;
+    border: none;
+}
+
+.button{
+    width: 100%;
+    height: 40px;
+    background: #fff;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgb(0, 0, 0, .1); 
+    cursor: pointer;
+    font-size: 16px;   
+    color: #333;
+    font-weight: 600;
+}
+
+.button:hover{
+    background: #bb55fa;
+    color: #fff;
+
+}
+
+
+nav{
+    background-color: #81fa55;
+}
+
+
+
+main{
+    padding: 60px;
+}
+
+main p{
+    text-align: justify;
+}
+.read_container{
+    background-color: rgba(237, 244, 236, 0.681);
+    width: 80%;
+    margin: 0 auto;
+    
+}
+.read_group1{
+    text-align: center;
+}
+#floating1{
+    background-color: #5591fa;
+    margin: auto;
+}
+
+header{
+    width: 100%;
+    height: 80px;
+    background: #81fa55;
+    display: flex;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    z-index: 400; 
+}
+
+.icon__menu{
+    width: 50px;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: translateX(10px);
+}
+
+.icon__menu i{
+    font-size: 25px;
+    cursor: pointer;
+    position: absolute;
+}
+
+.menu__side{
+    width: 80px;
+    height: 100%;
+    background: #81fa55;
+    position: fixed;
+    top: 0;
+    left: 0;
+    color: white;
+    font-size: 18px;
+    z-index: 300;
+    overflow: hidden;
+    overflow-y: scroll;
+    border-right: 20px solid #81fa55;
+    transition: all 300ms cubic-bezier(0.0785, 0.82, 0.165, 1);
+}
+
+/*Ocultar scroll para chrome, safari y opera*/
+.menu__side::-webkit-scrollbar{
+    display: none;
+}
+
+/*Ocultar scroll para IE, eEdge y Firefox*/
+.menu__side{
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+
+
+.name__page{
+    padding: 20px 30px;
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.name__page i{
+    width: 20px;
+    margin-right: 20px;
+    color: rgb(13, 12, 12);
+}
+
+.options__menu {
+    padding: 20px 30px;
+    top: 80px;
+    position: absolute;
+}
+
+.options__menu a{
+    color: rgb(13, 12, 12);
+    cursor: default;
+    display: block;
+    position: relative;
+    transition: color 300ms;
+}
+
+.options__menu a:hover{
+    color: white;
+}
+
+.options__menu .option{
+    padding: 20px 0px;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.options__menu .option i{
+    width: 20px;
+    margin-right: 15px;
+    cursor: pointer;
+}
+
+.options__menu .option h4{
+    font-weight: 200;
+    cursor: pointer;
+}
+
+a.selected{
+    color: rgb(37, 181, 243);
+}
+
+.selected:before{
+    content: '';
+    width: 3px;
+    height: 80%;
+    background-color: white;
+    position: absolute;
+    top: 10%;
+    left: -30px;
+}
+
+/*Clase para usar en JavaScript */
+
+.body_move{
+    margin-left: 150px;
+}
+
+.menu__side_move{
+    width: 150px;
+}
+
+/*formulario read profile*/
+
+.wrapper{
+    width: 750px;
+    background: rgba(0, 0, 0, .1);
+    border: 2px solid rgba(255, 255, 255, .2);
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    backdrop-filter: blur(50px);
+    border-radius: 10px;
+    color: #fff;
+    padding: 40px 35px 55px;
+    margin: 0 10px;
+  }
+  .wrapper h2{
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  .wrapper .input-box{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+  .input-box .input-field{
+    position: relative;
+    width: 47%;
+    height: 50px;
+    margin: 13px 0;
+  }
+  .input-box .input-field input{
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, .2);
+    outline: none;
+    font-size: 16px;
+    color: #fff;
+    border-radius: 6px;
+    padding: 15px 15px 15px 40px;
+  }
+  .input-box .input-field input::placeholder{
+    color: #fff;
+  }
+  .input-box .input-field i{
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+  .wrapper label{
+    display: inline-block;
+    font-size: 14.5px;
+    margin: 10px 0 23px;
+  }
+  .wrapper label input{
+    accent-color: #fff;
+    margin-right: 5px;
+  }
+  .wrapper .btn{
+    width: 100%;
+    height: 45px;
+    background: #fff;
+    border: none;
+    outline: none;
+    border-radius: 6px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+    cursor: pointer;
+    font-size: 16px;
+    color: #333;
+    font-weight: 600;
+  }
+
+@media screen and (max-width: 760px){
+    .body_move{
+        margin-left: 0px;
+    }
+
+    .menu__side_move{
+        width: 80px;
+        left: -80px;
+    }
+
+    .columnas {
+        column-count: 2; /* Ancho de las columnas en pantallas pequeñas */
+    }
+
+    .card-img-top{
+        width: 100px
+    }
+
+    .input-box .input-field{
+        width: 100%;
+        margin: 10px 0;
+    }
+}
